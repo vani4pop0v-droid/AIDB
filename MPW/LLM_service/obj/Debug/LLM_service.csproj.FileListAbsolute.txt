@@ -1,0 +1,15 @@
+C:\Users\USER\source\repos\LLM_service\bin\Debug\LLM_service.exe.config
+C:\Users\USER\source\repos\LLM_service\bin\Debug\LLM_service.exe
+C:\Users\USER\source\repos\LLM_service\bin\Debug\LLM_service.pdb
+C:\Users\USER\source\repos\LLM_service\obj\Debug\LLM_service.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\LLM_service\obj\Debug\MainWindow.g.cs
+C:\Users\USER\source\repos\LLM_service\obj\Debug\App.g.cs
+C:\Users\USER\source\repos\LLM_service\obj\Debug\LLM_service_MarkupCompile.cache
+C:\Users\USER\source\repos\LLM_service\obj\Debug\LLM_service_MarkupCompile.lref
+C:\Users\USER\source\repos\LLM_service\obj\Debug\MainWindow.baml
+C:\Users\USER\source\repos\LLM_service\obj\Debug\LLM_service.g.resources
+C:\Users\USER\source\repos\LLM_service\obj\Debug\LLM_service.Properties.Resources.resources
+C:\Users\USER\source\repos\LLM_service\obj\Debug\LLM_service.csproj.GenerateResource.cache
+C:\Users\USER\source\repos\LLM_service\obj\Debug\LLM_service.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\LLM_service\obj\Debug\LLM_service.exe
+C:\Users\USER\source\repos\LLM_service\obj\Debug\LLM_service.pdb
